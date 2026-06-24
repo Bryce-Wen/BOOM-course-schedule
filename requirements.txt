@@ -1,0 +1,2 @@
+# 无额外依赖，仅使用 Python 标准库
+# tkinter（Python 自带）
